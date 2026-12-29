@@ -1,0 +1,19 @@
+{
+  "id": "/Referentiel-moa-app/",
+  "name": "Référentiel MOA",
+  "short_name": "Référentiel",
+  "description": "Les textes qui s'appliquent à la maîtrise d'ouvrage autoroutière, les échéances et les points à vérifier pour chaque projet.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f0",
+  "theme_color": "#eef1f0",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/icone-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
