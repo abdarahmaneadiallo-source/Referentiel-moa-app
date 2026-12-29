@@ -1,6 +1,6 @@
 // Garde l'application sur l'appareil. La liste et l'empreinte sont écrites par scripts/construire.mjs.
-const FICHIERS = ["./","app-LEBJDEN2.css","app-SFKCV6Z2.js","icones/apple-180.png","icones/icone-192.png","icones/icone-512.png","icones/icone-masque-512.png","icones/icone.svg","manifest.webmanifest","polices/panneau-SOSBRNL4.woff2"];
-const PREFIXE = 'referentiel-moa-', CACHE = PREFIXE + '22e1f5922a30';
+const FICHIERS = ["./","app-HMS2ZA2U.css","app-ONX7LS5V.js","icones/apple-180.png","icones/icone-192.png","icones/icone-512.png","icones/icone-masque-512.png","icones/icone.svg","manifest.webmanifest","polices/panneau-SOSBRNL4.woff2"];
+const PREFIXE = 'referentiel-moa-', CACHE = PREFIXE + 'd5c0822fa426';
 
 self.addEventListener('install', (ev) => {
   ev.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS.map((f) => new Request(f, { cache: 'reload' })))));
